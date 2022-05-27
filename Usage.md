@@ -15,7 +15,7 @@ For VMWare Workstation:
 - Install vagrant plugin: [vagrant-vmware-desktop](https://www.vagrantup.com/docs/providers/vmware/installation)
 
 ## MacOS
-Only VirtualBox is supported. [Vagrant](https://www.vagrantup.com/docs/providers/vmware/known-issues) mentioned the following issue with VMware Fusion:
+Only VirtualBox is supported on macOS. [Vagrant](https://www.vagrantup.com/docs/providers/vmware/known-issues) mentioned the following issue with VMware Fusion:
 
 ```
 "Starting with the Big Sur release VMware Fusion is no longer able to create network devices with custom subnet and mask settings to attach to guests. This means custom IP addresses are not valid when creating a private network."
