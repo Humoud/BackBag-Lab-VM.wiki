@@ -1,4 +1,6 @@
 # Example Setups
+This section showcases different deployment that can be achieved by modifying the Vagrantfile.
+
 ### 1: Ubuntu Server + IIS Server
 Top of Vagrantfile:
 
