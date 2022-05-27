@@ -39,6 +39,11 @@ Now, you are expected to do the following:
 2. Select the configuration for those VMs
 3. Select which tools those VMs should have
 
+Below we detail two setups, for more setup ideas checkout the examples:
+  - [1: Ubuntu Server + IIS Server](/Humoud/BackBag-Lab-VM/wiki/Examples#1-ubuntu-server--iis-server)
+  - [2: Win10 + IIS Server](/Humoud/BackBag-Lab-VM/wiki/Examples#2-win10--iis-server)
+  - [3: AD + IIS Server (Joined to domain)](/Humoud/BackBag-Lab-VM/wiki/Examples#3-ad--iis-server-joined-to-domain)
+
 ***
 
 ## Spin Up Only The Windows Analyst VM
@@ -117,4 +122,3 @@ vagrant up nix01 --provider=virtualbox
 vagrant up winsrv02 --provider=virtualbox
 vagrant up win01 --provider=virtualbox
 ```
-
